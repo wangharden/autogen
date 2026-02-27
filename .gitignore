@@ -1,5 +1,10 @@
 .docusaurus/
 node_modules/
+
+# Local / user-specific config (may contain secrets)
+account.ini
+session.ini
+
 # Project
 /.vs
 # Visual Studio 2015/2017 cache/options directory
